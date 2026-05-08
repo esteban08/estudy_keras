@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predicción de Deserción Escolar | CRISP-ML</title>
+    <meta name="description" content="Proyecto de Machine Learning bajo metodología CRISP-ML para predecir la tasa de deserción escolar.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Predicción de Deserción Escolar</h1>
+            <p class="subtitle">Metodología CRISP-ML(Q)</p>
+        </header>
+
+        <main>
+            <section class="glass-card fade-in">
+                <h2>🎯 Objetivo y Propósito</h2>
+                <p>
+                    El objetivo principal de este proyecto es <strong>desarrollar un modelo predictivo</strong> capaz de estimar la tasa de deserción escolar en diferentes instituciones educativas. El propósito es proporcionar a los responsables políticos y educadores una herramienta basada en datos para identificar tempranamente áreas de riesgo y asignar recursos de manera eficiente para retener a los estudiantes.
+                </p>
+            </section>
+
+            <section class="glass-card fade-in delay-1">
+                <h2>⚠️ Identificación del Problema</h2>
+                <p>
+                    La deserción escolar es uno de los mayores desafíos del sistema educativo. Entender cómo variables como la cobertura, la tasa de aprobación y el tamaño del grupo influyen en la deserción es fundamental. Mediante técnicas de <strong>Machine Learning (Regresión Lineal)</strong>, podemos cuantificar estas relaciones y predecir resultados futuros.
+                </p>
+            </section>
+
+            <section class="glass-card fade-in delay-2">
+                <h2>📊 Diccionario de Datos (Variables)</h2>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Variable</th>
+                                <th>Tipo</th>
+                                <th>Descripción</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>DESERCIÓN</strong></td>
+                                <td>Continua (Target)</td>
+                                <td>Porcentaje de estudiantes que abandonan sus estudios.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>COBERTURA_NETA</strong></td>
+                                <td>Continua (Predictor)</td>
+                                <td>Relación de alumnos matriculados en la edad correspondiente.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>COBERTURA_BRUTA</strong></td>
+                                <td>Continua (Predictor)</td>
+                                <td>Relación total de alumnos matriculados frente a la población objetivo.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>APROBACIÓN</strong></td>
+                                <td>Continua (Predictor)</td>
+                                <td>Porcentaje de estudiantes que aprueban el grado académico.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>REPROBACIÓN</strong></td>
+                                <td>Continua (Predictor)</td>
+                                <td>Porcentaje de estudiantes que no logran aprobar el grado académico.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="glass-card fade-in delay-3 text-center">
+                <h2>🚀 Pruebe el Modelo</h2>
+                <p>El modelo predictivo ha sido desplegado exitosamente a través de Streamlit.</p>
+                <a href="http://localhost:8501" target="_blank" class="btn">Abrir Aplicación Streamlit</a>
+            </section>
+        </main>
+
+        <footer>
+            <p>Desarrollado con ❤️ usando Python, Scikit-Learn y Streamlit.</p>
+        </footer>
+    </div>
+</body>
+</html>
